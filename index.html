@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>StudySync Dashboard</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #F5F5FC;
+      color: #0F172A;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(16px);
+      border: 1px solid #E5E7EB;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .gradient-card {
+      background: linear-gradient(135deg, #7C5CFF, #9F7AEA);
+      color: white;
+    }
+
+    .hover-card {
+      transition: all 0.3s ease;
+    }
+
+    .hover-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(124, 92, 255, 0.15);
+    }
+
+    .sidebar {
+      background: rgba(255, 255, 255, 0.92);
+      border-right: 1px solid #E5E7EB;
+    }
+
+    .sidebar-item {
+      color: #475569;
+      transition: 0.2s ease;
+    }
+
+    .sidebar-item:hover {
+      background: #F3F0FF;
+      color: #7C5CFF;
+    }
+
+    .sidebar-active {
+      background: #EEE9FF;
+      color: #6D4CFF;
+      font-weight: 600;
+    }
+
+    .soft-card {
+      background: #FFFFFF;
+      border: 1px solid #ECECF3;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .purple-btn {
+      background: linear-gradient(135deg, #7C5CFF, #8B5CF6);
+      color: white;
+      transition: 0.3s ease;
+    }
+
+    .purple-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .progress-bg {
+      background: #E9E9F5;
+    }
+
+    .progress-fill {
+      background: linear-gradient(90deg, #7C5CFF, #9F7AEA);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="flex min-h-screen">
+
+    <!-- SIDEBAR -->
+    <aside class="w-72 sidebar p-6 hidden lg:block">
+
+      <h1 class="text-3xl font-extrabold text-indigo-500 mb-2">
+        StudySync
+      </h1>
+
+      <p class="text-slate-500 mb-10">
+        Focus. Level Up. Win.
+      </p>
+
+      <nav class="space-y-3">
+
+        <div class="sidebar-active p-4 rounded-2xl flex items-center gap-3">
+          🏠 Dashboard
+        </div>
+
+        <div class="sidebar-item p-4 rounded-2xl cursor-pointer flex items-center gap-3">
+          🎯 Focus Rooms
+        </div>
+
+        <div class="sidebar-item p-4 rounded-2xl cursor-pointer flex items-center gap-3">
+          📚 My Goals
+        </div>
+
+        <div class="sidebar-item p-4 rounded-2xl cursor-pointer flex items-center gap-3">
+          🏆 Leaderboard
+        </div>
+
+        <div class="sidebar-item p-4 rounded-2xl cursor-pointer flex items-center gap-3">
+          🌎 Community
+        </div>
+
+        <div class="sidebar-item p-4 rounded-2xl cursor-pointer flex items-center gap-3">
+          ⚡ Challenges
+        </div>
+
+        <div class="sidebar-item p-4 rounded-2xl cursor-pointer flex items-center gap-3">
+          🤖 AI Coach
+        </div>
+
+        <div class="sidebar-item p-4 rounded-2xl cursor-pointer flex items-center gap-3">
+          📜 Contracts
+        </div>
+
+        <div class="sidebar-item p-4 rounded-2xl cursor-pointer flex items-center gap-3">
+          🎓 Teach To Earn
+        </div>
+
+      </nav>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="flex-1 p-6 lg:p-10 overflow-y-auto">
+
+      <!-- TOP -->
+      <div class="flex flex-col lg:flex-row justify-between gap-6 items-start lg:items-center mb-10">
+
+        <div>
+          <h2 class="text-5xl font-bold">
+            Welcome back, Lakshitha 👋
+          </h2>
+
+          <p class="text-slate-500 mt-3 text-lg">
+            Ready to crush your goals today?
+          </p>
+        </div>
+
+        <button class="purple-btn px-8 py-4 rounded-2xl font-semibold shadow-lg">
+          + Start Focus Session
+        </button>
+
+      </div>
+
+      <!-- STATS -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-10">
+
+        <div class="glass p-6 rounded-3xl hover-card">
+
+          <p class="text-slate-500">
+            Today's Focus
+          </p>
+
+          <h3 class="text-5xl font-bold mt-3">
+            5.2h
+          </h3>
+
+          <p class="text-green-500 mt-3">
+            +1.3h from yesterday
+          </p>
+
+        </div>
+
+        <div class="glass p-6 rounded-3xl hover-card">
+
+          <p class="text-slate-500">
+            Day Streak
+          </p>
+
+          <h3 class="text-5xl font-bold mt-3">
+            18 🔥
+          </h3>
+
+          <p class="text-orange-500 mt-3">
+            Keep it going!
+          </p>
+
+        </div>
+
+        <div class="glass p-6 rounded-3xl hover-card">
+
+          <p class="text-slate-500">
+            XP Points
+          </p>
+
+          <h3 class="text-5xl font-bold mt-3">
+            24,850
+          </h3>
+
+          <p class="text-indigo-500 mt-3">
+            +1250 XP today
+          </p>
+
+        </div>
+
+        <div class="gradient-card p-6 rounded-3xl hover-card">
+
+          <p class="text-white/80">
+            Level
+          </p>
+
+          <h3 class="text-5xl font-bold mt-3">
+            24
+          </h3>
+
+          <p class="mt-3">
+            Scholar
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- FOCUS + AI -->
+      <div class="grid lg:grid-cols-3 gap-6 mb-10">
+
+        <!-- FOCUS MODES -->
+        <div class="glass rounded-3xl p-6 lg:col-span-2">
+
+          <div class="flex justify-between items-center mb-6">
+
+            <h3 class="text-3xl font-bold">
+              Focus Modes
+            </h3>
+
+            <span class="text-indigo-500 font-semibold">
+              Live Now
+            </span>
+
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-5">
+
+            <div class="soft-card p-6 rounded-3xl hover-card cursor-pointer">
+
+              <h4 class="font-bold text-2xl">
+                🍅 Pomodoro
+              </h4>
+
+              <p class="text-slate-500 mt-3">
+                25 min focus + short breaks
+              </p>
+
+            </div>
+
+            <div class="soft-card p-6 rounded-3xl hover-card cursor-pointer">
+
+              <h4 class="font-bold text-2xl">
+                🧠 Deep Focus
+              </h4>
+
+              <p class="text-slate-500 mt-3">
+                90 min deep work session
+              </p>
+
+            </div>
+
+            <div class="soft-card p-6 rounded-3xl hover-card cursor-pointer">
+
+              <h4 class="font-bold text-2xl">
+                📖 Exam Sprint
+              </h4>
+
+              <p class="text-slate-500 mt-3">
+                Intense study & revision
+              </p>
+
+            </div>
+
+            <div class="soft-card p-6 rounded-3xl hover-card cursor-pointer">
+
+              <h4 class="font-bold text-2xl">
+                🚨 Emergency Mode
+              </h4>
+
+              <p class="text-slate-500 mt-3">
+                Lock in and eliminate distractions
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- AI -->
+        <div class="glass rounded-3xl p-6">
+
+          <div class="flex justify-between items-center mb-6">
+
+            <h3 class="text-3xl font-bold">
+              AI Coach
+            </h3>
+
+            <span class="text-indigo-500">
+              View Insights →
+            </span>
+
+          </div>
+
+          <div class="space-y-5">
+
+            <div class="soft-card p-5 rounded-2xl">
+
+              <p class="text-slate-500">
+                Peak Productivity
+              </p>
+
+              <h4 class="font-bold text-2xl mt-2">
+                9 PM – 11 PM
+              </h4>
+
+            </div>
+
+            <div class="soft-card p-5 rounded-2xl">
+
+              <p class="text-slate-500">
+                Best Session Type
+              </p>
+
+              <h4 class="font-bold text-2xl mt-2">
+                Deep Focus
+              </h4>
+
+            </div>
+
+            <div class="soft-card p-5 rounded-2xl">
+
+              <p class="text-slate-500">
+                Weekly Trend
+              </p>
+
+              <h4 class="font-bold text-2xl text-green-500 mt-2">
+                +18% Focus Growth
+              </h4>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- GOALS -->
+      <div class="grid lg:grid-cols-2 gap-6">
+
+        <!-- ACTIVE GOALS -->
+        <div class="glass rounded-3xl p-6">
+
+          <div class="flex justify-between items-center mb-6">
+
+            <h3 class="text-3xl font-bold">
+              Active Goals
+            </h3>
+
+            <span class="text-indigo-500">
+              View All →
+            </span>
+
+          </div>
+
+          <div class="space-y-8">
+
+            <div>
+
+              <div class="flex justify-between mb-3">
+
+                <span class="font-semibold">
+                  Read 12 Books
+                </span>
+
+                <span class="text-indigo-500 font-bold">
+                  70%
+                </span>
+
+              </div>
+
+              <div class="w-full progress-bg rounded-full h-3">
+
+                <div class="progress-fill h-3 rounded-full w-[70%]"></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <div class="flex justify-between mb-3">
+
+                <span class="font-semibold">
+                  Complete CS Algorithms
+                </span>
+
+                <span class="text-indigo-500 font-bold">
+                  45%
+                </span>
+
+              </div>
+
+              <div class="w-full progress-bg rounded-full h-3">
+
+                <div class="progress-fill h-3 rounded-full w-[45%]"></div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- BADGES -->
+        <div class="glass rounded-3xl p-6">
+
+          <div class="flex justify-between items-center mb-6">
+
+            <h3 class="text-3xl font-bold">
+              Recent Badges
+            </h3>
+
+            <span class="text-indigo-500">
+              View All →
+            </span>
+
+          </div>
+
+          <div class="grid grid-cols-2 gap-5">
+
+            <div class="soft-card rounded-3xl p-5 text-center">
+              🔥
+              <p class="mt-3 font-semibold">14-Day Streak</p>
+            </div>
+
+            <div class="soft-card rounded-3xl p-5 text-center">
+              ⚡
+              <p class="mt-3 font-semibold">Focus Warrior</p>
+            </div>
+
+            <div class="soft-card rounded-3xl p-5 text-center">
+              📚
+              <p class="mt-3 font-semibold">Exam Beast</p>
+            </div>
+
+            <div class="soft-card rounded-3xl p-5 text-center">
+              🧠
+              <p class="mt-3 font-semibold">Deep Work Master</p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+</body>
+
+</html>
